@@ -16,7 +16,7 @@ Exit status: 0 on success, 1 if the round-trip check fails, 2 on a usage error.
 
 ## AI disclosure
 The entire program was written by a clanker.
-I did not provide any direction beyond suggesting it look at Scheme's own reader and Treesitter as potential starting points.
+I did not provide any direction beyond suggesting it look at Guile's own reader and Treesitter as potential starting points.
 
 Below is what the clanker had to say about the program and its creation process.
 
