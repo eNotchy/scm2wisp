@@ -7,7 +7,7 @@ The converter checks its own output. It reads your Scheme with Guile’s reader 
 ## Usage
 
 ```
-guile --no-auto-compile -s scm2wisp.scm input.scm [output.w]
+guile scm2wisp.scm input.scm [output.w]
 ```
 
 The self-check needs Guile 3.0.10 or later, which ships the Wisp reader. On older versions the tool prints a note and skips the check.
