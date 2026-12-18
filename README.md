@@ -1,6 +1,6 @@
 # scm2wisp: Converting Guile Scheme to Wisp
 
-A converter from Guile Scheme to [Wisp](https://www.draketo.de/software/wisp) (SRFI-119), written in Guile itself. The script is `scm2wisp.scm`.
+A converter from Guile Scheme to [Wisp](https://doc.guix.gnu.org/guile/latest/en/html_node/SRFI_002d119.html) (SRFI-119), written in Guile itself. The script is `scm2wisp.scm`.
 
 The converter checks its own output. It reads your Scheme with Guile’s reader and the generated Wisp with Guile’s own Wisp reader, then compares the two. If they aren’t identical, it exits with an error.
 
